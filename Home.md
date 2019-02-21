@@ -1,12 +1,12 @@
-## Welcome to RESTFest Midwest (May 31 - June 1, 2019)
+## Welcome to REST Fest Midwest (May 31 - June 1, 2019)
 
 #### Location
 <a href="https://www.google.com/maps/place/Start+Garden/@42.9661537,-85.6699129,15z/data=!4m5!3m4!1s0x0:0x7a6a91c9a38e58fc!8m2!3d42.9661537!4d-85.6699129">
 <address>Start Garden - <strong>40 Pearl St NW #200, Grand Rapids, MI 49503</strong></address></a>
 Right in the heart of downtown Grand Rapids!
 
-#### RESTFest 2018 Grand Rapids Content
- * [[What Is RESTFest?|WhatIsRESTFest]]
+#### REST Fest 2019 Grand Rapids Content
+ * [[What Is REST Fest?|WhatIsRESTFest]]
  * [[Agenda|Agenda]] - start here for Hack Day, Stack Day, 5in5's etc.
  * [[People|people]]
  * [[Panel Discussions|Panels]]
