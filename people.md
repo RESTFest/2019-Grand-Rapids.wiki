@@ -6,3 +6,4 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 
 1. [[Aaron Hedges|dashron]]
 2. [[Eric Oestrich|Eric Oestrich]]
+3. [[Evert Pot|Evert Pot]]
